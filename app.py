@@ -11,7 +11,7 @@ st.set_page_config(page_title="NEET Tamil AI", page_icon="📚")
 st.title("📚 NEET Tamil AI Assistant")
 st.subheader("Tamil Medium Students க்கான AI உதவியாளர்")
 
-API_KEY = "AIzaSyDaKvStGGdLIvdepE_-LgwIfxyM3efN-4w"
+  API_KEY = st.secrets["GOOGLE_API_KEY"]
 genai.configure(api_key=API_KEY)
 os.environ["GOOGLE_API_KEY"] = API_KEY
 
