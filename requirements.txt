@@ -1,0 +1,10 @@
+  streamlit
+   pymupdf
+   google-generativeai
+   google-genai
+   langchain
+   langchain-google-genai
+   langchain-community
+   langchain-text-splitters
+   langchain-core
+   chromadb
